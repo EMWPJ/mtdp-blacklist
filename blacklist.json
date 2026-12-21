@@ -1,6 +1,6 @@
 ﻿{
     "version":  2,
-    "updated":  "2026-12-18T14:25:56Z",
+    "updated":  "2026-12-21T14:24:24Z",
     "blacklist":  [
                       "MTDP0003",
                       "MTDP0004",
@@ -314,9 +314,6 @@
                     "MTDP2015":  [
                                      "f86936ef530d6c29b0ac4e408bdeaa63b601c127468af71dbde614495d9d408e"
                                  ],
-                    "MTDP2018":  [
-                                     "218a14b8f637372d0e28539d2b1ee66898af5ada68d064a92b778d191a70acaa"
-                                 ],
                     "MTDP2020":  [
                                      "1550ddeb89c78275d22b900ab27be72b51a8c6b4422ddc3da5c308db183121be"
                                  ],
@@ -368,6 +365,10 @@
                     "MTDP1100":  [
                                      "67345c0e6b4a62c9463459e1cf6c2ad51c6553afffe6ca35c02b36d53bfa7340",
                                      "8088dbdb384474aa0bd5dc932b9395daa574ba526847443fc6bbedf69d1d0cbd"
+                                 ],
+                    "MTDP2018":  [
+                                     "218a14b8f637372d0e28539d2b1ee66898af5ada68d064a92b778d191a70acaa",
+                                     "f5e1c0163feb4f435b5bd98dcbf59c746fc8bc870807b8821f38abf85724eb39"
                                  ]
                 }
 }
